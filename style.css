@@ -7,3 +7,139 @@ body {
   background-color: #e2beed;
   color: #1b161c;
 }
+
+button {
+  background-color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  font-family: "Quicksand", sans-serif;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.usb-box {
+  text-align: center;
+}
+
+.side-by-side {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.a-plug {
+  width: 180px;
+  height: 60px;
+  margin: 0 auto 12px;
+  background-color: #c9c9c9;
+  border-radius: 4px;
+  transition: transform 0.4s;
+}
+
+.a-block {
+  height: 30px;
+  background-color: white;
+  border-radius: 4px 4px 0 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 16px;
+}
+
+.c-plug {
+  width: 180px;
+  height: 60px;
+  margin: 0 auto 12px;
+  background-color: #c9c9c9;
+  border-radius: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  transition: transform 0.4s;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+}
+
+.pin {
+  width: 8px;
+  height: 12px;
+  background-color: #c9a227;
+  border-radius: 2px;
+}
+
+.flipped {
+  transform: rotate(180deg);
+}
+
+#stage {
+  position: relative;
+  width: 560px;
+  height: 120px;
+  margin: 0 auto;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+#phone {
+  position: absolute;
+  left: 380px;
+  top: 20px;
+  width: 180px;
+  height: 80px;
+  background-color: #2c2c2c;
+  border-radius: 12px 0 0 12px;
+  z-index: 2;
+}
+
+#port {
+  position: absolute;
+  left: 380px;
+  top: 51px;
+  width: 6px;
+  height: 18px;
+  background-color: black;
+  z-index: 3;
+}
+
+#cable {
+  position: absolute;
+  left: 0px;
+  top: 43px;
+  display: flex;
+  align-items: center;
+  cursor: grab;
+  touch-action: none;
+  z-index: 1;
+}
+
+.wire {
+  width: 100px;
+  height: 10px;
+  background-color: #444444;
+}
+
+.body {
+  width: 70px;
+  height: 34px;
+  background-color: #d1d1d1;
+  border-radius: 6px;
+}
+
+.tip {
+  width: 40px;
+  height: 16px;
+  background-color: #b3b3b3;
+  border-radius: 4px;
+}
+
+#force {
+  width: 400px;
+  accent-color: #6b2f7f;
+}
