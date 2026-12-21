@@ -1,0 +1,9 @@
+body {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: "Quicksand", sans-serif;
+  line-height: 1.6;
+  background-color: #e2beed;
+  color: #1b161c;
+}
