@@ -1,50 +1,49 @@
 let aPlug = document.getElementById("a-plug");
 let aResult = document.getElementById("a-result");
-let aTriesText = document.getElementById("a-tries");
-let aFlipped = false;
-let aNeedsFlip = Math.random() < 0.5;
-let aTries = 0;
+let aFlipped = true;
 
 document.getElementById("a-flip").addEventListener("click", function () {
+  aPlug.style.left = "16px";
+  aResult.textContent = "";
   aFlipped = !aFlipped;
   aPlug.classList.toggle("flipped");
 });
 
 document.getElementById("a-plug-in").addEventListener("click", function () {
-  aTries = aTries + 1;
-  aTriesText.textContent = aTries;
-
-  if (aFlipped == aNeedsFlip) {
+  if (aFlipped == false) {
+    aPlug.style.left = "124px";
     aResult.textContent = "It fits!";
-    aNeedsFlip = Math.random() < 0.5;
   } else {
-    aResult.textContent = "Wrong way up. Flip it and try again.";
+    aPlug.style.left = "44px";
+    aResult.textContent = "Bonk!";
+    setTimeout(function () {
+      aPlug.style.left = "16px";
+    }, 300);
   }
+});
+
+document.getElementById("a-unplug").addEventListener("click", function () {
+  aPlug.style.left = "16px";
+  aResult.textContent = "";
 });
 
 let cPlug = document.getElementById("c-plug");
 let cResult = document.getElementById("c-result");
-let cTriesText = document.getElementById("c-tries");
-let cTries = 0;
-
-for (let i = 0; i < 12; i++) {
-  let topPin = document.createElement("div");
-  topPin.className = "pin";
-  document.getElementById("row-top").appendChild(topPin);
-
-  let bottomPin = document.createElement("div");
-  bottomPin.className = "pin";
-  document.getElementById("row-bottom").appendChild(bottomPin);
-}
 
 document.getElementById("c-flip").addEventListener("click", function () {
+  cPlug.style.left = "16px";
+  cResult.textContent = "";
   cPlug.classList.toggle("flipped");
 });
 
 document.getElementById("c-plug-in").addEventListener("click", function () {
-  cTries = cTries + 1;
-  cTriesText.textContent = cTries;
+  cPlug.style.left = "124px";
   cResult.textContent = "It fits!";
+});
+
+document.getElementById("c-unplug").addEventListener("click", function () {
+  cPlug.style.left = "16px";
+  cResult.textContent = "";
 });
 
 let cable = document.getElementById("cable");

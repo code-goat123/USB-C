@@ -23,29 +23,39 @@
     <div class="side-by-side">
       <div>
         <p><b>USB-A</b></p>
-        <div id="a-plug" class="a-plug">
-          <div class="a-block">
-            <div class="pin"></div>
-            <div class="pin"></div>
-            <div class="pin"></div>
-            <div class="pin"></div>
+        <div class="lane">
+          <div class="port a-port">
+            <div class="hole a-hole"></div>
+            <div class="a-port-block"></div>
+          </div>
+          <div id="a-plug" class="plug a-plug flipped">
+            <div class="handle a-handle">USB-A</div>
+            <div class="shell"></div>
+            <div class="a-block"></div>
           </div>
         </div>
         <button id="a-flip">Flip</button>
         <button id="a-plug-in">Plug in</button>
+        <button id="a-unplug">Unplug</button>
         <p id="a-result"></p>
-        <p>Tries: <span id="a-tries">0</span></p>
       </div>
       <div>
         <p><b>USB-C</b></p>
-        <div id="c-plug" class="c-plug">
-          <div id="row-top" class="row"></div>
-          <div id="row-bottom" class="row"></div>
+        <div class="lane">
+          <div class="port c-port">
+            <div class="hole c-hole"></div>
+            <div class="c-port-block"></div>
+          </div>
+          <div id="c-plug" class="plug c-plug">
+            <div class="handle c-handle">USB-C</div>
+            <div class="shell"></div>
+            <div class="c-gap"></div>
+          </div>
         </div>
         <button id="c-flip">Flip</button>
         <button id="c-plug-in">Plug in</button>
+        <button id="c-unplug">Unplug</button>
         <p id="c-result"></p>
-        <p>Tries: <span id="c-tries">0</span></p>
       </div>
     </div>
   </div>
